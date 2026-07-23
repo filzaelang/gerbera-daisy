@@ -1,0 +1,6 @@
+{
+  "name": "Gerbera Daisy & Strengths",
+  "description": "An interactive Gerbera Daisy floral experience with inspirational quotes, background music, mirror reflection, and customizable themes.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
